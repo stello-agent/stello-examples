@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Demo 运行时生成数据
+demo/stello-data/
+demo/stello-data-*/
+demo/stello-graph.html
+
+# Visualizer 导出数据（运行 pnpm export 生成）
+visualizer-test/public/data.json
